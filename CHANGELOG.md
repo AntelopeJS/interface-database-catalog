@@ -1,6 +1,38 @@
 # Changelog
 
 
+## v0.1.2
+
+[compare changes](https://github.com/AntelopeJS/interface-database-catalog/compare/v0.1.1...v0.1.2)
+
+### 📦 Build
+
+- Bump tooling-configs to 0.10.7 and pnpm to 10.34.9 with a 24-hour release age ([#47](https://github.com/AntelopeJS/interface-database-catalog/pull/47))
+- **ci:** Sync tooling-configs 0.10.12 ([#50](https://github.com/AntelopeJS/interface-database-catalog/pull/50))
+- **deps:** Move tooling-configs to 0.10.14 ([#53](https://github.com/AntelopeJS/interface-database-catalog/pull/53))
+- **deps:** Move tooling-configs to 0.10.15 ([#54](https://github.com/AntelopeJS/interface-database-catalog/pull/54))
+
+### 🏡 Chore
+
+- **deps:** Update dependency rimraf to v6.1.4 ([#49](https://github.com/AntelopeJS/interface-database-catalog/pull/49))
+- **deps:** Update dependency oxlint-tsgolint to v7.0.2008 ([#48](https://github.com/AntelopeJS/interface-database-catalog/pull/48))
+- **deps:** Update non-major dependencies ([#51](https://github.com/AntelopeJS/interface-database-catalog/pull/51))
+- **deps:** Update antelopejs tooling configs ([#52](https://github.com/AntelopeJS/interface-database-catalog/pull/52))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.16 ([#55](https://github.com/AntelopeJS/interface-database-catalog/pull/55))
+- **deps:** Update dependency @antelopejs/core to ~1.24.0 ([#56](https://github.com/AntelopeJS/interface-database-catalog/pull/56))
+- **deps:** Update dependency @antelopejs/core to ~1.25.0 ([#58](https://github.com/AntelopeJS/interface-database-catalog/pull/58))
+- **deps:** Update dependency @antelopejs/core to v1.25.2 ([#59](https://github.com/AntelopeJS/interface-database-catalog/pull/59))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.19 ([#57](https://github.com/AntelopeJS/interface-database-catalog/pull/57))
+
+### 🤖 CI
+
+- Re-sync the AntelopeJS pack for the release app ([#45](https://github.com/AntelopeJS/interface-database-catalog/pull/45))
+- Stop forwarding the retired RELEASE_GITHUB_TOKEN ([#46](https://github.com/AntelopeJS/interface-database-catalog/pull/46))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.1.1
 
 [compare changes](https://github.com/AntelopeJS/interface-database-catalog/compare/v0.1.0...v0.1.1)
