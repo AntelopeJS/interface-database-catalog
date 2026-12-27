@@ -8,7 +8,7 @@ Use `@antelopejs/interface-database-catalog` to discover relations, inspect thei
 
 ## Before you begin
 
-Run inside an AntelopeJS module in development, connected to a provider that implements this catalog and does not own its tables. Every catalog function refuses outside development or on an instance that owns its tables. These refusals are safety boundaries. Do not work around them in production.
+Run inside an AntelopeJS module in development, connected to a provider that implements this catalog and does not own its tables. These limits are safety boundaries, described in [Refusals](#refusals). `SampleRows` answers row values, so turn the catalog on outside development only when the people who can reach it may read the data.
 
 ## Explore in increasing detail
 
@@ -141,8 +141,11 @@ The interface does not fix how the provider reads the rows. `@antelopejs/postgre
 
 Every function refuses:
 
-- outside development;
-- on a provider instance that owns its tables.
+- outside development, unless the provider's `catalog.enabled` option is `true`;
+- everywhere, when `catalog.enabled` is `false`;
+- on a provider instance that owns its tables, whatever `catalog.enabled` says.
+
+Development means `ajs project dev` or `ajs project run`.
 
 ## Test that a profile names no rare value
 
