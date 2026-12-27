@@ -57,6 +57,11 @@ describe("AssertNoRareValue", () => {
     ).to.not.throw();
   });
 
+  it("reads a row that has no prototype, as node:sqlite answers one", () => {
+    const row = { __proto__: null, level: 7001 };
+    expect(Checked({}, [[row]])).to.throw("result set 0 names 7001");
+  });
+
   it("fails a category counted 4 times, even one the fixture does not count", () => {
     expect(
       Checked({
