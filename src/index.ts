@@ -409,8 +409,9 @@ export type Probe = (config: ProbeConfig) => Promise<ProbeAnswer>;
 /**
  * The connected database: engine, version, database and role.
  *
- * Every function of this interface refuses outside development, and on a provider instance that
- * owns its tables rather than describing a database it was pointed at.
+ * Every function of this interface refuses on a provider instance that owns its tables rather than
+ * describing a database it was pointed at. It also refuses outside development, unless the
+ * provider's `catalog.enabled` option is `true`. `false` turns the catalog off everywhere.
  */
 export const Info = InterfaceFunction<() => Promise<CatalogInfo>>();
 
