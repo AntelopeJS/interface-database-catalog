@@ -31,7 +31,7 @@ export interface ProfileUnderTest {
 }
 
 function IsRow(value: ResultValue): value is { [key: string]: ResultValue } {
-  return value instanceof Object;
+  return typeof value === "object" && value !== null;
 }
 
 function Leaves(value: ResultValue): Array<string | number | boolean | null> {
