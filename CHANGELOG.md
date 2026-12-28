@@ -1,6 +1,44 @@
 # Changelog
 
 
+## v0.2.0
+
+[compare changes](https://github.com/AntelopeJS/interface-database-catalog/compare/v0.1.2...v0.2.0)
+
+### 🩹 Fixes
+
+- Repair the testing entry point and false statements in the docs ([#79](https://github.com/AntelopeJS/interface-database-catalog/pull/79))
+
+### 📖 Documentation
+
+- **catalog:** State that catalog.enabled opens the catalog outside development ([#80](https://github.com/AntelopeJS/interface-database-catalog/pull/80))
+
+### 🏡 Chore
+
+- **deps:** Update dependency @antelopejs/core to v1.25.3 ([#60](https://github.com/AntelopeJS/interface-database-catalog/pull/60))
+- **deps:** Update antelopejs tooling configs ([#61](https://github.com/AntelopeJS/interface-database-catalog/pull/61))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.22 ([#62](https://github.com/AntelopeJS/interface-database-catalog/pull/62))
+- **deps:** Update dependency @antelopejs/core to v1.25.5 ([#63](https://github.com/AntelopeJS/interface-database-catalog/pull/63))
+- **deps:** Update dependency @antelopejs/tooling-configs to ~0.11.0 ([#64](https://github.com/AntelopeJS/interface-database-catalog/pull/64))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.6 ([#65](https://github.com/AntelopeJS/interface-database-catalog/pull/65))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.7 ([#66](https://github.com/AntelopeJS/interface-database-catalog/pull/66))
+- **deps:** Update dependency @antelopejs/core to ~1.26.0 ([#67](https://github.com/AntelopeJS/interface-database-catalog/pull/67))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.8 ([#68](https://github.com/AntelopeJS/interface-database-catalog/pull/68))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.9 ([#70](https://github.com/AntelopeJS/interface-database-catalog/pull/70))
+- **deps:** Update antelopejs packages ([#69](https://github.com/AntelopeJS/interface-database-catalog/pull/69))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.10 ([#71](https://github.com/AntelopeJS/interface-database-catalog/pull/71))
+- **deps:** Update pnpm to v10.34.10 ([#73](https://github.com/AntelopeJS/interface-database-catalog/pull/73))
+- **deps:** Update dependency @types/node to ^22.20.8 ([#72](https://github.com/AntelopeJS/interface-database-catalog/pull/72))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.12 ([#74](https://github.com/AntelopeJS/interface-database-catalog/pull/74))
+- **deps:** Update antelopejs packages ([#75](https://github.com/AntelopeJS/interface-database-catalog/pull/75))
+- **deps:** Update dependency @antelopejs/tooling-configs to ~0.12.0 ([#76](https://github.com/AntelopeJS/interface-database-catalog/pull/76))
+- **deps:** Update antelopejs packages ([#77](https://github.com/AntelopeJS/interface-database-catalog/pull/77))
+- **deps:** Update antelopejs packages ([#78](https://github.com/AntelopeJS/interface-database-catalog/pull/78))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.1.2
 
 [compare changes](https://github.com/AntelopeJS/interface-database-catalog/compare/v0.1.1...v0.1.2)
